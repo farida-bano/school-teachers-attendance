@@ -1,5 +1,5 @@
 https://school-teachers-attendance-h9sswxcadvx5owgjwpl7xa.streamlit.app/
-# Smart Staff Attendance & Management System - README
+# Smart Staff Attendance & Management System 
 
 ## 📖 Overview
 **Smart Staff Manager** is a comprehensive web-based staff attendance and management system built with Streamlit. It provides educational institutions with an efficient solution for tracking staff attendance, managing employee data, and generating insightful analytics.
